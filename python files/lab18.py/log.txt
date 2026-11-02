@@ -1,0 +1,19 @@
+Challenges Faced While Writing Mathematics Learning Tool
+
+1. Challenges Faced:
+
+- Understanding recursion was a little difficult.
+- Writing the factorial function was challenging.
+- I faced difficulty in generating the Fibonacci series.
+- Using if-else conditions correctly needed attention.
+- Understanding the base condition was confusing.
+
+2. Errors Faced:
+
+- I made some syntax and indentation mistakes.
+- I corrected the conditions and function calls.
+- I tested the program to check the results.
+
+3. Conclusion:
+
+I learned how to use functions, recursion, loops, and conditions in Python. This program improved my logical thinking and coding skills.
