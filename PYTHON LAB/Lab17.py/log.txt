@@ -1,0 +1,16 @@
+Lab Reflection: Lab 17 - Student Records Handling
+
+1. Approach:
+
+Used a dictionary to store student names, roll numbers and marks. Used functions to calculate total and average marks. Used a menu to add, display and search student records.
+
+2. Errors Faced:
+
+- Error 1: Duplicate roll number.
+  Fix: Checked if the roll number already exists.
+- Error 2: Indentation error.
+  Fix: Corrected the indentation.
+
+3. Output:
+
+Successfully displayed all student records, added a new student and searched for student details. The program worked correctly and exited successfully.
